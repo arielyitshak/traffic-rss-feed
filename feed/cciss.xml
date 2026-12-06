@@ -5,39 +5,599 @@
     <link>https://www.cciss.it</link>
     <description>Notizie di traffico, eventi e informazioni</description>
     <item>
-      <title>A4 Brescia-Padova</title>
-      <description>A4 Brescia-Padova
- traffico rallentato causa traffico intenso  a Svincolo Peschiera  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:35:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:35:00Z</dc:date>
+      <title>A24 Roma-Teramo</title>
+      <description>A24 Roma-Teramo
+ veicolo fermo o in avaria dalle 19:48 del 6 dicembre 2026  a Svincolo Carsoli-Oricola in direzione da Teramo  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:49:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:49:00Z</dc:date>
     </item>
     <item>
-      <title>TG-CT Tangenziale Di Catania</title>
-      <description>TG-CT Tangenziale Di Catania
- code  a Svincolo S.Giorgio in direzione Svincolo Simeto - SS114  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:35:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:35:00Z</dc:date>
+      <title>A6 Torino-Savona</title>
+      <description>A6 Torino-Savona
+ veicolo in avaria  a Svincolo Marene - Interconnessione A33 in direzione Savona  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:48:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:48:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS71 Umbro Casentinese Romagnola</title>
+      <description>SS71 Umbro Casentinese Romagnola
+ mezzi spargisale in azione  tra 104,066 km dopo Incrocio Castiglione Lago/Svincolo Raccordo Bettolle-Pg e Incrocio Borello   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:47:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:47:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS131d-CN Dir/Centr. Nuorese</title>
+      <description>SS131d-CN Dir/Centr. Nuorese
+ traffico rallentato  a Incrocio Loiri-Porto San Paolo in direzione Incrocio SS131 Di C. Felice  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:43:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:43:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS1 Via Aurelia</title>
+      <description>SS1 Via Aurelia
+ mezzi spargisale in azione  tra 1,305 km dopo Livorno Zona Industriale e 130 m prima di Incrocio Ortonovo   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:43:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:43:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS3bis Bis tiberina (e45)</title>
+      <description>SS3bis Bis tiberina (e45)
+ mezzi spargisale in azione  tra 4,619 km dopo Incrocio Valsavignone e 8,02 km prima di Incrocio Quarto   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:41:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:41:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS62 Della Cisa</title>
+      <description>SS62 Della Cisa
+ mezzi spargisale in azione  tra 264 m dopo Incrocio Passo Della Cisa e 1,302 km prima di Incrocio Gaiano   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:41:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:41:00Z</dc:date>
     </item>
     <item>
       <title>A1 Firenze-Roma</title>
       <description>A1 Firenze-Roma
- veicolo fermo o in avaria dalle 11:32 del 6 dicembre 2026  tra Allacciamento Diramazione Roma Nord e Svincolo Guidonia - Montecelio  in direzione Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:33:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:33:00Z</dc:date>
+ veicolo fermo o in avaria dalle 19:41 del 6 dicembre 2026  tra Svincolo Fabro e Svincolo Chiusi-Chianciano  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:41:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:41:00Z</dc:date>
     </item>
     <item>
-      <title>A24 Roma-Teramo</title>
-      <description>A24 Roma-Teramo
- veicolo fermo o in avaria dalle 11:31 del 6 dicembre 2026  tra Svincolo Tagliacozzo e Allacciamento A25 Torano-Pescara  in direzione Teramo  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:33:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:33:00Z</dc:date>
+      <title>SS26 Della Valle D aosta</title>
+      <description>SS26 Della Valle D aosta
+ traffico rallentato causa incidente  a Incrocio Villefranche  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:39:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:39:00Z</dc:date>
     </item>
     <item>
-      <title>Genova Via Pra</title>
-      <description>Genova Via Pra
- incidente  a Via Taggia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:32:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:32:00Z</dc:date>
+      <title>A90-GRA Salaria-Casilina</title>
+      <description>A90-GRA Salaria-Casilina
+ traffico rallentato causa veicolo in fiamme  a Allacciamento 14: Allacciamento A24 Roma-Teramo in direzione Casilina  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:39:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:39:00Z</dc:date>
+    </item>
+    <item>
+      <title>A10 Genova-Ventimiglia</title>
+      <description>A10 Genova-Ventimiglia
+ veicolo fermo o in avaria dalle 19:38 del 6 dicembre 2026  tra Svincolo Celle Ligure e Svincolo Albisola  in direzione Ventimiglia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:39:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:39:00Z</dc:date>
+    </item>
+    <item>
+      <title>A14 Bologna-Ancona</title>
+      <description>A14 Bologna-Ancona
+ veicolo fermo o in avaria dalle 19:36 del 6 dicembre 2026  tra Allacciamento Diramazione Per Ravenna e Svincolo Faenza  in direzione Ancona  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:37:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:37:00Z</dc:date>
+    </item>
+    <item>
+      <title>A13 Bologna-Padova</title>
+      <description>A13 Bologna-Padova
+ veicolo fermo o in avaria dalle 19:34 del 6 dicembre 2026  tra Svincolo Altedo e Svincolo Bologna Interporto  in direzione Bologna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:35:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:35:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS131 Carlo Felice</title>
+      <description>SS131 Carlo Felice
+ traffico rallentato causa veicolo in fiamme  a Incrocio Villanouvaforru in direzione Incrocio Porto Torres  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:33:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:33:00Z</dc:date>
+    </item>
+    <item>
+      <title>A3 Napoli-Salerno</title>
+      <description>A3 Napoli-Salerno
+ veicolo fermo o in avaria dalle 19:31 del 6 dicembre 2026  tra Svincolo Torre Annunziata Nord e Svincolo Torre Del Greco  in direzione Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:32:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:32:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS19 Delle Calabrie</title>
+      <description>SS19 Delle Calabrie
+ mezzi spargisale in azione  tra 3,565 km dopo Incrocio Serre - SS488 Di Rocca D aspide e 1,338 km prima di Incrocio Sala Consilina - A3   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:31:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:31:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Via Aurelia</title>
+      <description>Roma Via Aurelia
+ incidente traffico rallentato  a Via di Porta Pertusa  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:25:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:25:00Z</dc:date>
+    </item>
+    <item>
+      <title>A52 Tangenziale Nord Di Milano</title>
+      <description>A52 Tangenziale Nord Di Milano
+ veicolo in panne  tra Svincolo Sesto S.Giovanni Sud: Cologno M. e Svincolo Sesto S.Giovanni (Diramazione Nord)  in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:22:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:22:00Z</dc:date>
+    </item>
+    <item>
+      <title>A14 Pescara-Bari</title>
+      <description>A14 Pescara-Bari
+ veicolo fermo o in avaria dalle 19:20 del 6 dicembre 2026  tra Allacciamento A16 Napoli-Canosa e Svincolo Canosa  in direzione Bari  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:21:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:21:00Z</dc:date>
+    </item>
+    <item>
+      <title>A52 Tangenziale Nord Di Milano</title>
+      <description>A52 Tangenziale Nord Di Milano
+ veicolo in panne  tra Svincolo SP131 Nova Milanese e Svincolo SP151 Cinisello B.Nord: Zona Industriale  in direzione Allacciamento Tangenziale Est Di Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:21:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:21:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS83 Marsicana</title>
+      <description>SS83 Marsicana
+ mezzi spargisale in azione  tra 839 m dopo Incrocio Gioia Dei Marsi e 1,22 km prima di Incrocio Alfedena   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:19:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:19:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS439 Sarzanese Valdera</title>
+      <description>SS439 Sarzanese Valdera
+ mezzi spargisale in azione  tra 354 m dopo Incrocio Saline Di Volterra - SS68 Di Val Cecina e 90 m prima di Incrocio SP158  in direzione Incrocio SP158  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:19:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:19:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS54 Del Friuli</title>
+      <description>SS54 Del Friuli
+ mezzi spargisale in azione  tra 1,065 km dopo Incrocio Pulfero e 87 m prima di Incrocio Valico Di Stupizza - Confine Con La Slovenia   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:19:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:19:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS7 Via Appia</title>
+      <description>SS7 Via Appia
+ lavori di manutenzione  a Incrocio Matera in direzione Incrocio P.zza Re di Roma  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:19:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:19:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Via Gregorio VII</title>
+      <description>Roma Via Gregorio VII
+ incidente traffico rallentato  a Largo Cardinal Agostino Galamini  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:17:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:17:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS3bis Bis tiberina (e45)</title>
+      <description>SS3bis Bis tiberina (e45)
+ mezzi spargisale in azione  tra 146 m dopo Incrocio Bagno Di Romagna e 202 m prima di Incrocio Monte Castello   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:15:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:15:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS398 Via Val Di Cornia</title>
+      <description>SS398 Via Val Di Cornia
+ mezzi spargisale in azione  tra Incrocio Monterotondo Maritt. - SS439 Sarzanese Val. e Incrocio Montegemoli   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:15:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:15:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Via Cassia</title>
+      <description>Roma Via Cassia
+ incidente traffico rallentato  tra Ponte Milvio e Via Castel Sant Elia  in direzione Via Castel Sant Elia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:12:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:12:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS5 Via Tiburtina Valeria</title>
+      <description>SS5 Via Tiburtina Valeria
+ mezzi spargisale in azione  tra 1,98 km dopo Incrocio Casello Celano A25 Torano-Pescara e 565 m prima di Incrocio Raiano - SS5 Diramazione Tiburtina Valeria   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:11:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:11:00Z</dc:date>
+    </item>
+    <item>
+      <title>A5 Raccordo A4</title>
+      <description>A5 Raccordo A4
+ veicolo in avaria  a Svincolo Albiano in direzione Allacciamento A4 Torino-Trieste  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:08:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:08:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS131d-CN Dir/Centr. Nuorese</title>
+      <description>SS131d-CN Dir/Centr. Nuorese
+ traffico rallentato causa mezzi spargisale in azione  tra 7,807 km dopo Incrocio Staz. Oniferi/Incrocio SS129 TraSvincolo Sarda e 373 m prima di Incrocio Ponte Marreri   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>A19 Palermo-Catania</title>
+      <description>A19 Palermo-Catania
+ traffico rallentato causa incidente  a Svincolo Gerbini in direzione Palermo  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS7 Via Appia</title>
+      <description>SS7 Via Appia
+ incidente  a Incrocio Matera  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS4 Via Salaria</title>
+      <description>SS4 Via Salaria
+ corsia chiusa causa incidente  a Incrocio Acquasanta Terme in direzione Incrocio Piazza Fiume  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>A11 Firenze-Pisa</title>
+      <description>A11 Firenze-Pisa
+ veicolo fermo o in avaria dalle 19:03 del 6 dicembre 2026  tra Svincolo Capannori e Svincolo Lucca  in direzione Pisa  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>A11 Firenze-Pisa</title>
+      <description>A11 Firenze-Pisa
+ veicolo fermo o in avaria dalle 19:05 del 6 dicembre 2026  tra Svincolo Lucca e Svincolo Capannori  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:06:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:06:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS389 Di Budduso  E Del Correboi</title>
+      <description>SS389 Di Budduso  E Del Correboi
+ traffico rallentato causa mezzi spargisale in azione  tra 1,048 km dopo Incrocio Budduso  - SS389 Dir/A e 77,27 km prima di Incrocio Staz. Villagrande   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:05:00Z</dc:date>
+    </item>
+    <item>
+      <title>A25 Torano-Pescara</title>
+      <description>A25 Torano-Pescara
+ vento forte dalle 15:31 del 6 dicembre 2026  tra Svincolo Celano e Svincolo Bussi-Popoli   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:02:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:02:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS84 Frentana</title>
+      <description>SS84 Frentana
+ mezzi spargisale in azione  tra 280 m dopo Incrocio Valico Della Forchetta e 10,19 km prima di Incrocio Casoli   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 18:01:00 GMT</pubDate>
+      <dc:date>2026-12-06T18:01:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS10 Padana Inferiore</title>
+      <description>SS10 Padana Inferiore
+ mezzi spargisale in azione  tra 4,67 km dopo Incrocio Alessandria e 4,843 km prima di Incrocio S.Giuliano   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:55:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:55:00Z</dc:date>
+    </item>
+    <item>
+      <title>A1 Milano-Bologna</title>
+      <description>A1 Milano-Bologna
+ personale su strada causa lavori dalle 18:54 alle 19:39 del 6 dicembre 2026  tra Svincolo Piacenza Nord e Allacciamento Piacenza sud  in direzione Bologna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:55:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:55:00Z</dc:date>
+    </item>
+    <item>
+      <title>A16 Napoli-Canosa</title>
+      <description>A16 Napoli-Canosa
+ veicolo fermo o in avaria dalle 18:07 del 6 dicembre 2026  tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento  in direzione Canosa  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:51:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:51:00Z</dc:date>
+    </item>
+    <item>
+      <title>A2 Autostrada del Mediterraneo</title>
+      <description>A2 Autostrada del Mediterraneo
+ non funzionante impianto di illuminazione tunnel  tra 9,486 km dopo Svincolo S.Mango D aquino e 13,162 km prima di Area di servizio  Lamezia   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:49:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:49:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS35 Dei Giovi</title>
+      <description>SS35 Dei Giovi
+ mezzi spargisale in azione  tra 388 m dopo Incrocio Pietrabissarra e 176 m prima di Incrocio Serravalle - SS35 Bis Dei Giovi   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:47:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:47:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS598 Di Fondo Valle D agri</title>
+      <description>SS598 Di Fondo Valle D agri
+ traffico rallentato causa mezzi spargisale in azione  tra Incrocio Atena Lucana A3 Sa-Rc - SS95 Di Brienza e 450 m prima di Incrocio Eraclea - SS106 Jonica   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:47:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:47:00Z</dc:date>
+    </item>
+    <item>
+      <title>A4 Milano-Brescia</title>
+      <description>A4 Milano-Brescia
+ code a tratti causa incontro sportivo dalle 18:38 del 6 dicembre 2026  tra Barriera Di Milano Est e Svincolo Viale Monte Ceneri incrocio Viale Certosa  in direzione Torino  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:40:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:40:00Z</dc:date>
+    </item>
+    <item>
+      <title>Genova Via Ventimiglia</title>
+      <description>Genova Via Ventimiglia
+ incidente  a Via Ventimiglia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:40:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:40:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS42 Del Tonale E Della Mendola</title>
+      <description>SS42 Del Tonale E Della Mendola
+ traffico rallentato causa mezzi spargisale in azione  tra 275 m dopo Incrocio Edolo - SS39 Del Passo Di Aprica e 846 m prima di Incrocio Passo Del Tonale   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:35:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:35:00Z</dc:date>
+    </item>
+    <item>
+      <title>A55 Tangenziale Sud Di Torino</title>
+      <description>A55 Tangenziale Sud Di Torino
+ incidente causa imprecisate  a Svincolo Santena in direzione Svincolo Santena - A21 Torino-Brescia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:33:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:33:00Z</dc:date>
+    </item>
+    <item>
+      <title>A10 Genova-Ventimiglia</title>
+      <description>A10 Genova-Ventimiglia
+ veicolo in avaria in uscita  a Area di servizio  Bordighera  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:32:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:32:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS17 Dell appennino Abruzzese E Appulo-Sannitico</title>
+      <description>SS17 Dell appennino Abruzzese E Appulo-Sannitico
+ mezzi spargisale in azione  tra 1,449 km dopo Incrocio Sulmona - SS479 Sannite e 5,938 km prima di Incrocio Roccaraso - SS84 Frentana   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:27:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:27:00Z</dc:date>
+    </item>
+    <item>
+      <title>A4 Brescia-Padova</title>
+      <description>A4 Brescia-Padova
+ traffico rallentato causa traffico intenso  tra Svincolo Peschiera e Svincolo Brescia Centro  in direzione Brescia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:26:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:26:00Z</dc:date>
+    </item>
+    <item>
+      <title>Genova Via Merano</title>
+      <description>Genova Via Merano
+ incidente  a Via Merano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:23:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:23:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS418 Spoletina</title>
+      <description>SS418 Spoletina
+ mezzi spargisale in azione  tra Incrocio Acquasparta - SS3 Bis Tiberina e Incrocio S.Giovanni Di Baiano   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:19:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:19:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Lungotevere Maresciallo Cadorna</title>
+      <description>Roma Lungotevere Maresciallo Cadorna
+ incidente traffico rallentato  a Ponte Duca d Aosta  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:17:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:17:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS685 NSA27 - Delle Tre Valli Umbre</title>
+      <description>SS685 NSA27 - Delle Tre Valli Umbre
+ mezzi spargisale in azione  tra 2,032 km dopo Incrocio Capodacqua e 605 m prima di Incrocio SS320 - Serravalle   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:15:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:15:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS5 Via Tiburtina Valeria</title>
+      <description>SS5 Via Tiburtina Valeria
+ mezzi spargisale in azione  tra 244 m dopo Incrocio Bussi Sul Tirino - SS153 Della Valle Del Tirino e Incrocio Villareia - Raccordo Chieti-Pescara   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:09:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:09:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS12 Dell abetone E Del Brennero</title>
+      <description>SS12 Dell abetone E Del Brennero
+ mezzi spargisale in azione  tra 3,735 km dopo Incrocio SP80 e 16 km prima di Incrocio Verona Nord - SS11 Padana Superiore   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:09:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:09:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS13 Pontebbana</title>
+      <description>SS13 Pontebbana
+ mezzi spargisale in azione  tra 154,506 km dopo Incrocio Godega Di S.Urbano e Incrocio Thorl/Confine Con L austria   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:09:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:09:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS166 Degli Alburni</title>
+      <description>SS166 Degli Alburni
+ traffico rallentato causa mezzi spargisale in azione  tra 722 m dopo Incrocio Bellosguardo e 250 m prima di Incrocio Staz. Di Atena Lucana - SS19 - SS95   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS614 Della Maielletta</title>
+      <description>SS614 Della Maielletta
+ mezzi spargisale in azione  tra Incrocio Pretoro - SS539 Di Manoppello e Incrocio Blokhaus   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 17:01:00 GMT</pubDate>
+      <dc:date>2026-12-06T17:01:00Z</dc:date>
+    </item>
+    <item>
+      <title>A23 Palmanova-Tarvisio</title>
+      <description>A23 Palmanova-Tarvisio
+ mezzi spargisale in azione dalle 17:57 del 6 dicembre 2026  tra Svincolo Pontebba e Svincolo Dogana Di Coccau-Confine Di Stato   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:58:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:58:00Z</dc:date>
+    </item>
+    <item>
+      <title>A6 Torino-Savona</title>
+      <description>A6 Torino-Savona
+ lavori  tra 756 m prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia e 8,04 km dopo Svincolo Altare  in direzione Torino  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:40:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:40:00Z</dc:date>
+    </item>
+    <item>
+      <title>A6 Torino-Savona</title>
+      <description>A6 Torino-Savona
+ lavori  tra 7,55 km dopo Svincolo Altare e 1,684 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia  in direzione Savona  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:40:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:40:00Z</dc:date>
+    </item>
+    <item>
+      <title>A6 Torino-Savona</title>
+      <description>A6 Torino-Savona
+ lavori  tra 3 km dopo Svincolo Altare e 9,681 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia  in direzione Savona  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:40:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:40:00Z</dc:date>
+    </item>
+    <item>
+      <title>A6 Torino-Savona</title>
+      <description>A6 Torino-Savona
+ lavori  tra 6,4 km dopo Svincolo Altare e 6,534 km prima di Allacciamento Savona-Zinola-Vado-Allacciamento A10 Ge-Ventimiglia  in direzione Savona  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:40:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:40:00Z</dc:date>
+    </item>
+    <item>
+      <title>A52 Tangenziale Nord Di Milano</title>
+      <description>A52 Tangenziale Nord Di Milano
+ code causa traffico intenso  a Svincolo Sesto S.Giovanni (Diramazione Nord) in direzione Svincolo SP44 Milano-Meda: Lentate-Bruzzano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:36:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:36:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Via Nomentana</title>
+      <description>Roma Via Nomentana
+ incidente traffico rallentato  a Via Ettore Romagnoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:36:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:36:00Z</dc:date>
+    </item>
+    <item>
+      <title>A27 Mestre-Belluno</title>
+      <description>A27 Mestre-Belluno
+ mezzi spargisale in azione dalle 17:31 del 6 dicembre 2026  tra Svincolo Vittorio Veneto Nord e Svincolo Pian Di Vedoia-SS51 Di Alemagna   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:32:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:32:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS16 Adriatica</title>
+      <description>SS16 Adriatica
+ corsia chiusa causa incidente  a Aeroporto in direzione Incrocio Otranto - SS173 Delle Terme Salentine  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 16:15:00 GMT</pubDate>
+      <dc:date>2026-12-06T16:15:00Z</dc:date>
+    </item>
+    <item>
+      <title>A1 Milano-Bologna</title>
+      <description>A1 Milano-Bologna
+ mezzi spargisale in azione dalle 15:14 del 6 dicembre 2026  tra Allacciamento Milano-Tangenziale Est e Svincolo Piacenza Nord   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 15:17:00 GMT</pubDate>
+      <dc:date>2026-12-06T15:17:00Z</dc:date>
+    </item>
+    <item>
+      <title>A24 Tratto Urbano</title>
+      <description>A24 Tratto Urbano
+ code causa viabilità esterna non riceve dalle 15:58 del 6 dicembre 2026  tra Svincolo Portonaccio - Galla Placidia e Svincolo Tangenziale Est  in direzione tangenziale Est  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 15:01:00 GMT</pubDate>
+      <dc:date>2026-12-06T15:01:00Z</dc:date>
+    </item>
+    <item>
+      <title>A14 Pescara-Bari</title>
+      <description>A14 Pescara-Bari
+ perdita di carico dalle 15:52 del 6 dicembre 2026  tra Svincolo Pescara N. Citta  S.Angelo e Allacciamento A25 Torano-Pescara  in direzione Bari  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 14:53:00 GMT</pubDate>
+      <dc:date>2026-12-06T14:53:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Circonvallazione Aurelia</title>
+      <description>Roma Circonvallazione Aurelia
+ incidente traffico rallentato  tra Via Aurelia e Piazza di Villa Carpegna  in direzione Piazza di Villa Carpegna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 14:47:00 GMT</pubDate>
+      <dc:date>2026-12-06T14:47:00Z</dc:date>
+    </item>
+    <item>
+      <title>Bologna Via Toscana</title>
+      <description>Bologna Via Toscana
+ incidente  a Via Toscana  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 14:37:00 GMT</pubDate>
+      <dc:date>2026-12-06T14:37:00Z</dc:date>
+    </item>
+    <item>
+      <title>A15 Parma-La Spezia</title>
+      <description>A15 Parma-La Spezia
+ lavori  tra 100 m dopo Allacciamento A1 Milano-Napoli e 4,92 km prima di Svincolo Parma Ovest  in direzione La Spezia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 14:13:00 GMT</pubDate>
+      <dc:date>2026-12-06T14:13:00Z</dc:date>
+    </item>
+    <item>
+      <title>A56 Tangenziale Di Napoli</title>
+      <description>A56 Tangenziale Di Napoli
+ veicolo fermo o in avaria dalle 14:39 del 6 dicembre 2026  tra Svincolo Zona Ospedaliera e Svincolo Camaldoli  in direzione Pozzuoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 13:41:00 GMT</pubDate>
+      <dc:date>2026-12-06T13:41:00Z</dc:date>
+    </item>
+    <item>
+      <title>A14 Pescara-Bari</title>
+      <description>A14 Pescara-Bari
+ vento forte dalle 04:21 del 6 dicembre 2026  tra Svincolo Cattolica e Svincolo Poggio Imperiale   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 13:14:00 GMT</pubDate>
+      <dc:date>2026-12-06T13:14:00Z</dc:date>
+    </item>
+    <item>
+      <title>SS1 Via Aurelia</title>
+      <description>SS1 Via Aurelia
+ divieto di circolazione dei mezzi  con peso superiore a 7,5 tonnellate causa misure di sicurezza dalle 00:01 del 16 aprile alle 23:59 del 15 dicembre 2026  tra Incrocio Montenero e Incrocio Quercianella - SS1 Var   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 12:23:00 GMT</pubDate>
+      <dc:date>2026-12-06T12:23:00Z</dc:date>
+    </item>
+    <item>
+      <title>A23 Palmanova-Tarvisio</title>
+      <description>A23 Palmanova-Tarvisio
+ personale su strada dalle 13:06 del 6 dicembre 2026  tra Svincolo Carnia e Svincolo Pontebba  in direzione Tarvisio  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 GMT</pubDate>
+      <dc:date>2026-12-06T12:07:00Z</dc:date>
+    </item>
+    <item>
+      <title>Tangenziale Est (RM)</title>
+      <description>Tangenziale Est (RM)
+ traffico rallentato causa riduzione di carreggiata  a Incrocio Uscita Corso di Francia in direzione Incrocio Piazzale degli Eroi  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 11:20:00 GMT</pubDate>
+      <dc:date>2026-12-06T11:20:00Z</dc:date>
+    </item>
+    <item>
+      <title>A1 Roma-Napoli</title>
+      <description>A1 Roma-Napoli
+ vento forte dalle 10:22 del 6 dicembre 2026  tra Svincolo San Vittore e Svincolo Caserta Nord   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 11:17:00 GMT</pubDate>
+      <dc:date>2026-12-06T11:17:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Via Emilio Morosini</title>
+      <description>Roma Via Emilio Morosini
+ manifestazione dalle 09:00 alle 14:00 del 10 dicembre 2026  a Viale di Trastevere  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 10:50:00 GMT</pubDate>
+      <dc:date>2026-12-06T10:50:00Z</dc:date>
+    </item>
+    <item>
+      <title>A2 Autostrada del Mediterraneo</title>
+      <description>A2 Autostrada del Mediterraneo
+ corsia chiusa causa fondo stradale dissestato  tra 6,453 km dopo Svincolo Lauria Sud e 176 m prima di Svincolo Lauria Nord   &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 10:47:00 GMT</pubDate>
+      <dc:date>2026-12-06T10:47:00Z</dc:date>
+    </item>
+    <item>
+      <title>Roma Via Emilio Morosini</title>
+      <description>Roma Via Emilio Morosini
+ manifestazione dalle 09:00 alle 14:00 del 11 dicembre 2026  a Viale di Trastevere  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sun, 06 Dec 2026 10:41:00 GMT</pubDate>
+      <dc:date>2026-12-06T10:41:00Z</dc:date>
     </item>
     <item>
       <title>A16 Napoli-Canosa</title>
@@ -47,305 +607,11 @@
       <dc:date>2026-12-06T10:31:00Z</dc:date>
     </item>
     <item>
-      <title>A90-GRA Aurelia-Salaria</title>
-      <description>A90-GRA Aurelia-Salaria
- incidente  a Svincolo 7: Castel Giubileo in direzione Aurelia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:29:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:29:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- veicolo fermo o in avaria dalle 11:28 del 6 dicembre 2026  tra Svincolo Valdichiana e Svincolo Chiusi-Chianciano  in direzione Roma  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:29:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:29:00Z</dc:date>
-    </item>
-    <item>
-      <title>A8 Milano-Varese</title>
-      <description>A8 Milano-Varese
- code causa mostra dalle 11:28 del 6 dicembre 2026  tra Allacciamento Fiorenza-Allacciamento A4 (milano V.Le Certosa) e Svincolo Fiera Milano  in direzione Varese  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:29:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:29:00Z</dc:date>
-    </item>
-    <item>
-      <title>A7 Milano-Genova</title>
-      <description>A7 Milano-Genova
- veicolo in panne  tra Allacciamento Diramazione Predosa-Bettole e Svincolo Serravalle Scrivia  in direzione Genova  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:27:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:27:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Bari-Taranto</title>
-      <description>A14 Bari-Taranto
- personale su strada causa lavori dalle 11:25 alle 12:10 del 6 dicembre 2026  tra Incrocio SP117 - Buscate-Cuggiono e Svincolo Taranto  in direzione Taranto  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:27:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:27:00Z</dc:date>
-    </item>
-    <item>
-      <title>A13 Bologna-Padova</title>
-      <description>A13 Bologna-Padova
- veicolo fermo o in avaria dalle 11:24 del 6 dicembre 2026  tra Svincolo Bologna Interporto e Svincolo Altedo  in direzione Padova  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:26:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:26:00Z</dc:date>
-    </item>
-    <item>
-      <title>RA02 Raccordo Autostradale Salerno-Avellino</title>
-      <description>RA02 Raccordo Autostradale Salerno-Avellino
- veicolo in avaria  a Svincolo Avellino-SS7bis Terra Di Lavoro in direzione Raccordo Autostradale Salerno  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>A5 Torino-Courmayeur</title>
-      <description>A5 Torino-Courmayeur
- mezzi spargisale in azione dalle 11:23 del 6 dicembre 2026  tra Incrocio Controllo Merci AO / A5 e Svincolo A05-SS26DIR   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Roma-Napoli</title>
-      <description>A1 Roma-Napoli
- veicolo fermo o in avaria dalle 11:24 del 6 dicembre 2026  tra Svincolo Cassino e Svincolo Pontecorvo  in direzione Roma  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>A16 Napoli-Canosa</title>
-      <description>A16 Napoli-Canosa
- veicolo fermo o in avaria dalle 11:23 del 6 dicembre 2026  tra Svincolo Avellino Est e Svincolo Benevento - Raccordo Di Benevento  in direzione Canosa  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Pescara-Bari</title>
-      <description>A14 Pescara-Bari
- veicolo fermo o in avaria dalle 11:08 del 6 dicembre 2026  tra Svincolo Andria-Barletta e Svincolo Canosa  in direzione Pescara  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:22:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:22:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Pescara-Bari</title>
-      <description>A14 Pescara-Bari
- veicolo fermo o in avaria dalle 11:11 del 6 dicembre 2026  tra Svincolo Pescara N. Citta  S.Angelo e Allacciamento A25 Torano-Pescara  in direzione Bari  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:19:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:19:00Z</dc:date>
-    </item>
-    <item>
-      <title>A3 Napoli-Salerno</title>
-      <description>A3 Napoli-Salerno
- code causa viabilità esterna non riceve dalle 11:16 del 6 dicembre 2026  a Svincolo Pompei in direzione da Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:18:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:18:00Z</dc:date>
-    </item>
-    <item>
-      <title>A30 Caserta-Salerno</title>
-      <description>A30 Caserta-Salerno
- veicolo fermo o in avaria dalle 11:12 del 6 dicembre 2026  tra Svincolo Nola e Allacciamento A1 Milano-Napoli  in direzione Caserta  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:17:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:17:00Z</dc:date>
-    </item>
-    <item>
-      <title>A51 Tangenziale Est Di Milano</title>
-      <description>A51 Tangenziale Est Di Milano
- traffico rallentato causa traffico intenso  tra Svincolo Linate: V.Le Forlanini-Sp14 Rivoltana e Svincolo C.A.M.M.: Monlue   in direzione Allacciamento A1 Milano-Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:16:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:16:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- code causa traffico intenso dalle 11:12 del 6 dicembre 2026  tra Svincolo Monte San Savino e Svincolo Arezzo  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:13:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:13:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- traffico rallentato causa veicolo fermo o in avaria dalle 11:12 del 6 dicembre 2026  tra Svincolo Orvieto e Svincolo Fabro  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:13:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:13:00Z</dc:date>
-    </item>
-    <item>
-      <title>A24 Roma-Teramo</title>
-      <description>A24 Roma-Teramo
- veicolo fermo o in avaria dalle 11:10 del 6 dicembre 2026  tra Svincolo Vicovaro-Mandela e Svincolo Carsoli-Oricola  in direzione Teramo  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:13:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:13:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Pescara-Bari</title>
-      <description>A14 Pescara-Bari
- pedoni dalle 11:11 del 6 dicembre 2026  tra Svincolo Pescara N. Citta  S.Angelo e Allacciamento A25 Torano-Pescara  in direzione Bari  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:13:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:13:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Ancona-Pescara</title>
-      <description>A14 Ancona-Pescara
- perdita di carico dalle 11:10 del 6 dicembre 2026  tra Svincolo Grottammare e Svincolo San Benedetto Del Tronto  in direzione Pescara  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:11:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:11:00Z</dc:date>
-    </item>
-    <item>
-      <title>Perugia Via Pallotta</title>
-      <description>Perugia Via Pallotta
- incidente  a Via Pallotta  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:09:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:09:00Z</dc:date>
-    </item>
-    <item>
-      <title>A5 Torino-Courmayeur</title>
-      <description>A5 Torino-Courmayeur
- code a tratti per 0 m causa traffico intenso  a Svincolo Aosta Gran S. Bernardo in direzione Courmayeur  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:08:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:08:00Z</dc:date>
-    </item>
-    <item>
-      <title>RA02 Raccordo Autostradale Salerno-Avellino</title>
-      <description>RA02 Raccordo Autostradale Salerno-Avellino
- traffico rallentato causa incidente  a Svincolo Avellino-SS7bis Terra Di Lavoro in direzione Raccordo Autostradale Salerno  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:07:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:07:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Milano-Bologna</title>
-      <description>A1 Milano-Bologna
- veicolo fermo o in avaria dalle 11:06 del 6 dicembre 2026  tra Svincolo Reggio Emilia e Allacciamento A22 Modena-Brennero  in direzione Bologna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:07:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:07:00Z</dc:date>
-    </item>
-    <item>
-      <title>SP43(BZ) Passo Furcia</title>
-      <description>SP43(BZ) Passo Furcia
- tratto chiuso causa corteo dalle 17:00 alle 17:30 del 6 dicembre 2026  tra Incrocio SS49-Valdaora e Incrocio SP61-Valdaora di Mezzo   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:05:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:05:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- veicolo fermo o in avaria dalle 11:03 del 6 dicembre 2026  tra Svincolo Orvieto e Svincolo Fabro  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:04:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:04:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- code causa traffico intenso dalle 11:01 del 6 dicembre 2026  tra Svincolo Valdarno e Svincolo Arezzo  in direzione Roma  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:03:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:03:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- code causa traffico intenso dalle 10:31 del 6 dicembre 2026  a Svincolo Arezzo  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:02:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:02:00Z</dc:date>
-    </item>
-    <item>
       <title>Roma Piazza dei Santi Apostoli</title>
       <description>Roma Piazza dei Santi Apostoli
  manifestazione dalle 10:00 alle 15:00 del 10 dicembre 2026  a Piazza dei Santi Apostoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
       <pubDate>Sun, 06 Dec 2026 10:02:00 GMT</pubDate>
       <dc:date>2026-12-06T10:02:00Z</dc:date>
-    </item>
-    <item>
-      <title>A10 Genova-Ventimiglia</title>
-      <description>A10 Genova-Ventimiglia
- code a tratti per 2 km causa lavori  tra 295 m dopo Svincolo Spotorno e 3,896 km prima di Svincolo Orco Feglino  in direzione Ventimiglia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:01:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:01:00Z</dc:date>
-    </item>
-    <item>
-      <title>A21 Torino-Brescia</title>
-      <description>A21 Torino-Brescia
- animali morti  a Allacciamento A4 Torino-Trieste in direzione Brescia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:01:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:01:00Z</dc:date>
-    </item>
-    <item>
-      <title>A8 Diramazione Per Gallarate-Gattico</title>
-      <description>A8 Diramazione Per Gallarate-Gattico
- veicolo fermo o in avaria dalle 10:56 del 6 dicembre 2026  tra Barriera Di Gallarate Ovest e Svincolo Besnate  in direzione A26 Genova Voltri-Gravellona Toce  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <dc:date>2026-12-06T10:00:00Z</dc:date>
-    </item>
-    <item>
-      <title>Giussano Via Puccini</title>
-      <description>Giussano Via Puccini
- incidente  a Via Puccini  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:56:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:56:00Z</dc:date>
-    </item>
-    <item>
-      <title>Roma Via di Casal del Marmo</title>
-      <description>Roma Via di Casal del Marmo
- incidente traffico rallentato  a Via della Palmarola  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:53:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:53:00Z</dc:date>
-    </item>
-    <item>
-      <title>SS28 Del Colle Di Nava</title>
-      <description>SS28 Del Colle Di Nava
- incidente  a Incrocio Nucetto  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:53:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:53:00Z</dc:date>
-    </item>
-    <item>
-      <title>Genova Via Fabio Filzi</title>
-      <description>Genova Via Fabio Filzi
- incidente  a Via Fabio Filzi  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:51:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:51:00Z</dc:date>
-    </item>
-    <item>
-      <title>A13 Bologna-Padova</title>
-      <description>A13 Bologna-Padova
- personale su strada dalle 10:48 del 6 dicembre 2026  tra Svincolo Rovigo Sud - Villa Marzana e Svincolo Ferrara Sud  in direzione Bologna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:50:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:50:00Z</dc:date>
-    </item>
-    <item>
-      <title>A50 Tangenziale Ovest Di Milano</title>
-      <description>A50 Tangenziale Ovest Di Milano
- code a tratti causa traffico intenso  tra Svincolo Settimo Milanese-SS11: S.Siro-Fiera e Svincolo SS33 Del Sempione: Rho-Pero  in direzione Allacciamento A8 Milano-Varese  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:49:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:49:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Bologna-Ancona</title>
-      <description>A14 Bologna-Ancona
- veicolo fermo o in avaria dalle 10:44 del 6 dicembre 2026  tra Svincolo Imola e Svincolo Castel S.Pietro  in direzione Bologna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:45:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:45:00Z</dc:date>
-    </item>
-    <item>
-      <title>A10 Genova-Ventimiglia</title>
-      <description>A10 Genova-Ventimiglia
- veicolo fermo o in avaria dalle 10:39 del 6 dicembre 2026  tra Allacciamento A26 Ge Voltri-Gravellona T. e Svincolo Arenzano  in direzione Ventimiglia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:42:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:42:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- code a tratti causa traffico intenso dalle 10:37 del 6 dicembre 2026  tra Svincolo Magliano Sabina e Svincolo Orte  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:39:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:39:00Z</dc:date>
-    </item>
-    <item>
-      <title>A50 Tangenziale Ovest Di Milano</title>
-      <description>A50 Tangenziale Ovest Di Milano
- code causa traffico intenso  a Svincolo SS33 Del Sempione: Rho-Pero in direzione Allacciamento A1 Milano-Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:38:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:38:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Milano-Bologna</title>
-      <description>A1 Milano-Bologna
- problemi in area di servizio causa guasto impianto dalle 10:35 del 6 dicembre 2026  a Area di servizio  Arda in direzione Bologna  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:37:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:37:00Z</dc:date>
     </item>
     <item>
       <title>SS84 Frentana</title>
@@ -355,165 +621,11 @@
       <dc:date>2026-12-06T09:37:00Z</dc:date>
     </item>
     <item>
-      <title>A14 Ancona-Pescara</title>
-      <description>A14 Ancona-Pescara
- personale su strada causa rimozione ostacolo dalle 10:35 del 6 dicembre 2026  tra Svincolo Pedaso e Svincolo Fermo-Porto S.Giorgio  in direzione Ancona  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:36:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:36:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Firenze-Roma</title>
-      <description>A1 Firenze-Roma
- veicolo fermo o in avaria dalle 10:27 del 6 dicembre 2026  tra Svincolo Firenze Sud e Svincolo Incisa - Reggello  in direzione Roma  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:28:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:28:00Z</dc:date>
-    </item>
-    <item>
-      <title>A21 Torino-Brescia</title>
-      <description>A21 Torino-Brescia
- nebbia a banchi  tra Svincolo Castelvetro e Svincolo Pontevico Robecco   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:28:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:28:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Milano-Bologna</title>
-      <description>A1 Milano-Bologna
- code causa traffico intenso dalle 10:20 del 6 dicembre 2026  tra Svincolo Modena Nord e Allacciamento A22 Modena-Brennero  in direzione Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:26:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:26:00Z</dc:date>
-    </item>
-    <item>
-      <title>Roma Piazzale Magellano</title>
-      <description>Roma Piazzale Magellano
- incidente traffico rallentato  a Piazzale Magellano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:26:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:26:00Z</dc:date>
-    </item>
-    <item>
-      <title>A7 Milano-Genova</title>
-      <description>A7 Milano-Genova
- fondo stradale dissestato  tra Svincolo Tortona e Allacciamento Diramazione Predosa-Bettole  in direzione Genova  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>Vicenza Via Magenta</title>
-      <description>Vicenza Via Magenta
- incidente  a Via Magenta  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>Genova Via di Casanova</title>
-      <description>Genova Via di Casanova
- incidente  a Via di Casanova  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:24:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:24:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Roma-Napoli</title>
-      <description>A1 Roma-Napoli
- vento forte dalle 10:22 del 6 dicembre 2026  tra Svincolo San Vittore e Svincolo Caianello   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:24:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:24:00Z</dc:date>
-    </item>
-    <item>
-      <title>A50 Tangenziale Ovest Di Milano</title>
-      <description>A50 Tangenziale Ovest Di Milano
- code per 2 km causa traffico intenso  tra Svincolo SS11 Padana Superiore E SS33: Molino Dorino e Svincolo SS33 Del Sempione: Rho-Pero  in direzione Allacciamento A8 Milano-Varese  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:24:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:24:00Z</dc:date>
-    </item>
-    <item>
-      <title>A4 Brescia-Padova</title>
-      <description>A4 Brescia-Padova
- code a tratti causa traffico intenso  tra Allacciamento Interconnessione A21 e Svincolo Desenzano  in direzione Padova  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:23:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:23:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Roma-Napoli</title>
-      <description>A1 Roma-Napoli
- veicolo fermo o in avaria dalle 10:16 del 6 dicembre 2026  tra Svincolo Valmontone e Allacciamento Diramazione Roma Sud  in direzione Firenze  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:20:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:20:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Diramazione Roma Nord</title>
-      <description>A1 Diramazione Roma Nord
- traffico rallentato causa traffico intenso dalle 10:17 del 6 dicembre 2026  tra Allacciamento A90-GRA e Svincolo Settebagni  in direzione autostrada Milano-Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:19:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:19:00Z</dc:date>
-    </item>
-    <item>
-      <title>Cernusco sul Naviglio Via Alessandro Manzoni</title>
-      <description>Cernusco sul Naviglio Via Alessandro Manzoni
- incidente  a Via Alessandro Manzoni  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:19:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:19:00Z</dc:date>
-    </item>
-    <item>
-      <title>Milano Viale Monza</title>
-      <description>Milano Viale Monza
- incidente  a Viale Monza  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:18:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:18:00Z</dc:date>
-    </item>
-    <item>
-      <title>Roma Via Cristoforo Colombo</title>
-      <description>Roma Via Cristoforo Colombo
- veicolo in avaria traffico rallentato  a Via Diade in direzione Ostia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:07:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:07:00Z</dc:date>
-    </item>
-    <item>
-      <title>A23 Palmanova-Tarvisio</title>
-      <description>A23 Palmanova-Tarvisio
- veicolo fermo o in avaria dalle 09:01 del 6 dicembre 2026  tra Svincolo Malborghetto-Valbruna e Svincolo Tarvisio Sud  in direzione Tarvisio  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:05:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:05:00Z</dc:date>
-    </item>
-    <item>
-      <title>Roma Via Prenestina</title>
-      <description>Roma Via Prenestina
- incidente traffico rallentato  a Via Prenestina Nuova  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 09:05:00 GMT</pubDate>
-      <dc:date>2026-12-06T09:05:00Z</dc:date>
-    </item>
-    <item>
-      <title>Milano Viale Sabotino</title>
-      <description>Milano Viale Sabotino
- incidente  a Viale Sabotino  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:59:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:59:00Z</dc:date>
-    </item>
-    <item>
       <title>A14 Pescara-Bari</title>
       <description>A14 Pescara-Bari
  veicolo fermo o in avaria dalle 09:39 del 6 dicembre 2026  tra Svincolo San Severo e Svincolo Foggia  in direzione Bari  &lt;br/&gt; (Fonte: www.cciss.it)</description>
       <pubDate>Sun, 06 Dec 2026 08:57:00 GMT</pubDate>
       <dc:date>2026-12-06T08:57:00Z</dc:date>
-    </item>
-    <item>
-      <title>A4 Torino-Milano</title>
-      <description>A4 Torino-Milano
- code a tratti causa fiera  tra 200 m prima di Svincolo Pero - Diramazione Molino Dorino e Allacciamento Nodo di Pero  in direzione Torino  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:56:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:56:00Z</dc:date>
-    </item>
-    <item>
-      <title>Botticino Via Longhetta</title>
-      <description>Botticino Via Longhetta
- incidente  a Via Longhetta  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:54:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:54:00Z</dc:date>
-    </item>
-    <item>
-      <title>A4 Milano-Brescia</title>
-      <description>A4 Milano-Brescia
- code causa traffico intenso dalle 09:49 del 6 dicembre 2026  a Svincolo Bergamo in direzione da Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:50:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:50:00Z</dc:date>
     </item>
     <item>
       <title>Roma Via Ignazio Giorgi</title>
@@ -523,46 +635,11 @@
       <dc:date>2026-12-06T08:33:00Z</dc:date>
     </item>
     <item>
-      <title>A1 Roma-Napoli</title>
-      <description>A1 Roma-Napoli
- personale su strada causa lavori dalle 09:23 del 6 dicembre 2026  tra Svincolo Capua e Svincolo Caianello  in direzione Roma  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:25:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>Roma Via del Canale della Lingua</title>
-      <description>Roma Via del Canale della Lingua
- incidente possibili rallentamenti  a Via Niceneto  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:21:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:21:00Z</dc:date>
-    </item>
-    <item>
       <title>Roma Piazza San Pietro</title>
       <description>Roma Piazza San Pietro
  cerimonia pubblica dalle 18:00 alle 19:30 del 7 dicembre 2026  a Piazza San Pietro  &lt;br/&gt; (Fonte: www.cciss.it)</description>
       <pubDate>Sun, 06 Dec 2026 08:18:00 GMT</pubDate>
       <dc:date>2026-12-06T08:18:00Z</dc:date>
-    </item>
-    <item>
-      <title>Genova Via Giovanni da Verrazzano</title>
-      <description>Genova Via Giovanni da Verrazzano
- ghiaccio  a Via Giovanni da Verrazzano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:16:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:16:00Z</dc:date>
-    </item>
-    <item>
-      <title>Genova Via Augusto Pedullà</title>
-      <description>Genova Via Augusto Pedullà
- ghiaccio  a Via Augusto Pedullà  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:14:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:14:00Z</dc:date>
-    </item>
-    <item>
-      <title>Genova Ponte Nicholas Green</title>
-      <description>Genova Ponte Nicholas Green
- ghiaccio  a Ponte Nicholas Green  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 08:13:00 GMT</pubDate>
-      <dc:date>2026-12-06T08:13:00Z</dc:date>
     </item>
     <item>
       <title>Roma Piazza del Popolo</title>
@@ -579,27 +656,6 @@
       <dc:date>2026-12-06T08:09:00Z</dc:date>
     </item>
     <item>
-      <title>A1 Milano-Bologna</title>
-      <description>A1 Milano-Bologna
- personale su strada dalle 08:55 del 6 dicembre 2026  tra Svincolo Reggio Emilia e Svincolo Terre di Canossa - Campegine  in direzione Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 07:56:00 GMT</pubDate>
-      <dc:date>2026-12-06T07:56:00Z</dc:date>
-    </item>
-    <item>
-      <title>SS129 Trasversale Sarda</title>
-      <description>SS129 Trasversale Sarda
- traffico rallentato causa lavori di manutenzione  tra 971 m dopo Incrocio Silanus e 2,147 km prima di Incrocio Bortigali   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 07:53:00 GMT</pubDate>
-      <dc:date>2026-12-06T07:53:00Z</dc:date>
-    </item>
-    <item>
-      <title>A12 Roma-Civitavecchia</title>
-      <description>A12 Roma-Civitavecchia
- veicolo fermo o in avaria dalle 08:48 del 6 dicembre 2026  tra Svincolo S.Severa-S.Marinella e Svincolo Civitavecchia Sud  in direzione S.s. 1 Aurelia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:00 GMT</pubDate>
-      <dc:date>2026-12-06T07:51:00Z</dc:date>
-    </item>
-    <item>
       <title>Roma Via di Santa Cornelia</title>
       <description>Roma Via di Santa Cornelia
  strada chiusa causa lavori di rifacimento del manto stradale dalle 08:30 del 7 alle 16:30 del 16 dicembre 2026  a Via di Santa Cornelia  &lt;br/&gt; (Fonte: www.cciss.it)</description>
@@ -614,25 +670,11 @@
       <dc:date>2026-12-06T07:39:00Z</dc:date>
     </item>
     <item>
-      <title>Genova Corso Ugo Bassi</title>
-      <description>Genova Corso Ugo Bassi
- semaforo non funzionante correttamente  a Via Ambrogio Spinola  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 07:35:00 GMT</pubDate>
-      <dc:date>2026-12-06T07:35:00Z</dc:date>
-    </item>
-    <item>
       <title>A56 Tangenziale Di Napoli</title>
       <description>A56 Tangenziale Di Napoli
  veicoli lenti dalle 08:23 del 6 dicembre 2026  tra Svincolo Camaldoli e Svincolo Vomero  in direzione Pozzuoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
       <pubDate>Sun, 06 Dec 2026 07:25:00 GMT</pubDate>
       <dc:date>2026-12-06T07:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>Cassanese Moderna</title>
-      <description>Cassanese Moderna
- fondo stradale dissestato  tra Segrate e Centro Intermodale  in direzione Nord  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 07:23:00 GMT</pubDate>
-      <dc:date>2026-12-06T07:23:00Z</dc:date>
     </item>
     <item>
       <title>A24 Roma-Teramo</title>
@@ -642,13 +684,6 @@
       <dc:date>2026-12-06T07:22:00Z</dc:date>
     </item>
     <item>
-      <title>A1 Milano-Bologna</title>
-      <description>A1 Milano-Bologna
- personale su strada dalle 07:52 del 6 dicembre 2026  tra Svincolo Modena Sud e Svincolo Modena Nord  in direzione Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 06:52:00 GMT</pubDate>
-      <dc:date>2026-12-06T06:52:00Z</dc:date>
-    </item>
-    <item>
       <title>A10 Genova-Ventimiglia</title>
       <description>A10 Genova-Ventimiglia
  vento forte dalle 20:52 del 5 dicembre 2026  tra Svincolo Genova Voltri e Allacciamento A10 - A06 al Km 45   &lt;br/&gt; (Fonte: www.cciss.it)</description>
@@ -656,53 +691,18 @@
       <dc:date>2026-12-06T06:28:00Z</dc:date>
     </item>
     <item>
-      <title>TG-PR Tangenziale Di Parma (ss9)</title>
-      <description>TG-PR Tangenziale Di Parma (ss9)
- lavori di manutenzione  a Svincolo Via Moletolo in direzione Svincolo SS9 Via Emilia (direzione Re)  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 06:01:00 GMT</pubDate>
-      <dc:date>2026-12-06T06:01:00Z</dc:date>
-    </item>
-    <item>
-      <title>A8 Milano-Varese</title>
-      <description>A8 Milano-Varese
- impianto di distribuzione carburante chiuso causa guasto impianto dalle 06:16 del 6 dicembre 2026  a Area di servizio  Brughiera in direzione Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 05:18:00 GMT</pubDate>
-      <dc:date>2026-12-06T05:18:00Z</dc:date>
-    </item>
-    <item>
-      <title>A1 Milano-Bologna</title>
-      <description>A1 Milano-Bologna
- problemi in area di servizio causa guasto impianto dalle 08:44 del 5 novembre 2026  a Area di servizio  Somaglia in direzione Milano  &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 05:09:00 GMT</pubDate>
-      <dc:date>2026-12-06T05:09:00Z</dc:date>
-    </item>
-    <item>
-      <title>A5 Raccordo A4</title>
-      <description>A5 Raccordo A4
- nebbia  tra Allacciamento A5 Torino-Courmayeur e Svincolo Albiano   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 03:54:00 GMT</pubDate>
-      <dc:date>2026-12-06T03:54:00Z</dc:date>
-    </item>
-    <item>
-      <title>A14 Pescara-Bari</title>
-      <description>A14 Pescara-Bari
- vento forte dalle 04:21 del 6 dicembre 2026  tra Svincolo Vasto Sud e Svincolo Poggio Imperiale   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 03:22:00 GMT</pubDate>
-      <dc:date>2026-12-06T03:22:00Z</dc:date>
-    </item>
-    <item>
-      <title>A10 Genova-Ventimiglia</title>
-      <description>A10 Genova-Ventimiglia
- vento forte  tra Allacciamento A10 - A06 al Km 45 e Svincolo Albenga   &lt;br/&gt; (Fonte: www.cciss.it)</description>
-      <pubDate>Sun, 06 Dec 2026 03:04:00 GMT</pubDate>
-      <dc:date>2026-12-06T03:04:00Z</dc:date>
-    </item>
-    <item>
       <title>A1 Roma-Napoli</title>
       <description>A1 Roma-Napoli
  veicolo in fiamme dalle 22:44 del 5 dicembre 2026  tra Svincolo Centro Direzionale e Allacciamento A3 Napoli-Salerno  in direzione Napoli  &lt;br/&gt; (Fonte: www.cciss.it)</description>
       <pubDate>Sat, 05 Dec 2026 22:21:00 GMT</pubDate>
       <dc:date>2026-12-05T22:21:00Z</dc:date>
+    </item>
+    <item>
+      <title>A25 Torano-Pescara</title>
+      <description>A25 Torano-Pescara
+ perdita di carico dalle 23:00 del 5 dicembre 2026  tra Svincolo Scafa-Alanno e Svincolo Casauria-Torre De  Passeri  in direzione autostrada Roma-Teramo  &lt;br/&gt; (Fonte: www.cciss.it)</description>
+      <pubDate>Sat, 05 Dec 2026 22:01:00 GMT</pubDate>
+      <dc:date>2026-12-05T22:01:00Z</dc:date>
     </item>
   </channel>
 </rss>
